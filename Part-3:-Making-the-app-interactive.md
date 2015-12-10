@@ -130,7 +130,7 @@ var generateCartoCSS = function(originalCartoCSS, widgets) {
 
 ## Task 7: Apply filters to the stats
 
-The stats are currently not consistent with the results that are being displayed on the map. Go back to the `loadStats` function and make sure the query is adding conditions to filter the stats.
+The stats are currently not consistent with the results that are being displayed on the map. This is because the filter conditions are not being used in the query to fetch the stats. Go back to the `loadStats` function and make sure the query is adding conditions to filter the stats.
 
 
 ```
@@ -151,7 +151,6 @@ var loadStats = function(stats, widgets) {
 }
 
 ```
-
 
 ## Task 8: Add two more widgets
 
@@ -192,3 +191,5 @@ Add another widget that will filter results by price range:
     ]
   });
 ```
+
+END OF THE WORKSHOP!
