@@ -46,8 +46,13 @@ Add the URL of the listing
 ####Task 5: Add Pop-Up  
 Open Map view and activate the AirBnB layer, then click on a dot. 
 
-It calls up a popup with an active dialog to turn on info. Add:  
-URL
-Price
-Name
+It calls up a popup with an active dialog to turn on info. 
+
+Open up the side panel and 
+add the URL, Price, Neighbourhood
+
+
+####Task 6: Explore the data a little to get to know it
+Open up filter dialog and try filtering by a few columns and see what you discover. 
+
 
