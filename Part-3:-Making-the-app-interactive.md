@@ -1,4 +1,5 @@
-**BEFORE YOU START: **
+
+**BEFORE YOU START:**
 
 1. Download the [zip file with the app skeleton](https://github.com/CartoDB/cartodb15-workshop/blob/master/CartoDB15-workshop-skeleton.zip) and unzip it to a local folder.
 2. Open the `index.html` page.
