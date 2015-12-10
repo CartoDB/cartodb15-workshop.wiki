@@ -1,4 +1,4 @@
-## Airbnb Insights Workshop: CartoDB 2015 Partner Conference
+## Airbnb Insights Workshop
 
 - [Part 1: ]()
 - [Part 2: Cartographic Design ](https://github.com/CartoDB/cartodb15-workshop/wiki/Cartographic-Design)
