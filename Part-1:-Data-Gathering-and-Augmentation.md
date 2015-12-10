@@ -1,13 +1,13 @@
 ## Airbnb Insights: Data Gathering and Augmentation
 
-First we will gather all the data and enter it into the URL field in the CartoDB import page.  
+First we will gather all the data, zipped up and import it as a map.  
 
 
 ### Data sets we will need:
-1. AirBnB Locations in New York City http://insideairbnb.com/get-the-data.html
+1. AirBnB Locations in New York City [http://insideairbnb.com/get-the-data.html](http://insideairbnb.com/get-the-data.html)
 2. New York Subway Stations (CartoDB data library)
 3. New York Subway Lines (CartoDB data library)
-4. POI: High Line, Top of the Rock, World Trade Center (Hand-built)
+4. POI: High Line, Top of the Rock, World Trade Center (Hand-placed points)
 
 #### Task 1: Download the data
 To make it easy , we've zipped all the datasets are here:  
@@ -15,7 +15,7 @@ To make it easy , we've zipped all the datasets are here:
 
 #### Task 2: Import the data and make a map 
  
-Drag the zipped file to the Maps view make a map from the zipped files.   
+Download the file above. Drag the zipped file to the maps view make a map from the zipped files.   
 #### Task 3: Make the data public  
 We want each dataset to look like this:
  ![upload](https://raw.githubusercontent.com/CartoDB/cartodb15-workshop/master/img/finalPrivacy.png)  
