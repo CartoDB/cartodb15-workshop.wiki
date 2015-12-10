@@ -5,7 +5,7 @@ Let's take a look at the map that Jeff added the data to
 ### Overview
 1. Choose a basemap
 2. Position the map at our opening zoom of 12
-3. Design the subway lines, subway stops, Airbnb listings, label points of interest and the neighborhoods
+3. Design the subway lines, subway stops, Airbnb listings, and then label points of interest
 4. Publish the map
 
 #### Task 1: Basemap
