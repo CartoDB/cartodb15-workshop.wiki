@@ -3,7 +3,7 @@
 
 1. Download the [zip file with the app skeleton](https://github.com/CartoDB/cartodb15-workshop/blob/master/CartoDB15-workshop-skeleton.zip) and unzip it to a local folder.
 2. Open the `index.html` page.
-3. Make sure all the datasets we're using for this example and the map are PUBLIC
+3. Make sure all the datasets we're using for this example and the map are **PUBLIC**.
 
 ## Task 1: Connect the app to your viz.json file
 
