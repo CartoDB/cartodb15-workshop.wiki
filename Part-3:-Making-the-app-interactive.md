@@ -35,10 +35,6 @@ model.
 **WARNING: Replace `YOUR_USERNAME` with your user name.**
 
 ```
-  var statsQuery = "SELECT COUNT(price) AS count, ROUND(AVG(price), 2) AS avg, MAX(price) AS max, MIN(price) AS min FROM airbnb_listings";
-
-  console.log('STATS QUERY', statsQuery);
-
   cartodb.SQL({ user: 'YOUR_USERNAME'}).execute(statsQuery, function(data) {
     var row = data.rows[0];
     stats.set({
