@@ -1,7 +1,6 @@
 ## Airbnb Insights: Data Gathering and Augmentation
-
+Main page: http://bit.ly/cdb15techworkshop
 First we will gather all the data, zipped up and import it as a map.  
-
 
 ### Data sets we will need:
 1. AirBnB Locations in New York City [http://insideairbnb.com/get-the-data.html](http://insideairbnb.com/get-the-data.html)
@@ -55,4 +54,4 @@ add the URL, Price, Neighbourhood
 ####Task 6: Explore the data a little to get to know it
 Open up filter dialog and try filtering by a few columns and see what you discover. 
 
-
+Open up the Filter tray and select the price column and filter by under and over $1000. This is fun
