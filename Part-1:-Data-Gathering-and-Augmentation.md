@@ -1,5 +1,6 @@
 ## Airbnb Insights: Data Gathering and Augmentation
-Main page: http://bit.ly/cdb15techworkshop
+Main page: http://bit.ly/cdb15techworkshop  
+
 First we will gather all the data, zipped up and import it as a map.  
 
 ### Data sets we will need:
@@ -15,7 +16,7 @@ To make it easy , we've zipped all the datasets are here:
 #### Task 2: Import the data and make a map 
  
 Download the file above. Drag the zipped file to the maps view make a map from the zipped files.   
-#### Task 3: Make the data public  
+#### Task 3: Make the data and map public  
 We want each dataset to look like this:
  ![upload](https://raw.githubusercontent.com/CartoDB/cartodb15-workshop/master/img/finalPrivacy.png)  
 1. Switch to the Datasets view and Click on the layer in the Datasets view on the 'private'.  
@@ -23,7 +24,7 @@ We want each dataset to look like this:
 
 #### Task 4: Augment the data  
 We added a few bits of data to get the distance from the subway
-Add Columns to make room for subway distance and URL
+#####Add Columns to make room for subway distance and URL
     
     ALTER TABLE airbnb_listings
     ADD COLUMN distance_to_closest_subway_station numeric;
@@ -31,14 +32,14 @@ Add Columns to make room for subway distance and URL
     ALTER TABLE airbnb_listings
     ADD COLUMN url text;
 
-Set the distance to subway station
+#####Set the distance to subway station
 Dividing by 1609 converts from meters to miles
     
     UPDATE airbnb_listings SET distance_to_closest_subway_station = (
     SELECT st_distance(airbnb_listings.the_geom::geography, nycstations.the_geom::geography)/1609 AS distance_to_closest_subway_station
     FROM nycstations
     ORDER BY airbnb_listings.the_geom <#> nycstations.the_geom LIMIT 1  
-Add the URL of the listing  
+#####Add the URL of the listing  
 
     UPDATE airbnb_listings SET url = CONCAT('https://www.airbnb.com/rooms/', id)
 
